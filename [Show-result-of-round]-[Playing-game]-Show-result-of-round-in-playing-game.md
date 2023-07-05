@@ -1,7 +1,5 @@
 # [Show result of round] [Playing game] Show result of round in playing game
 
-- [General information](#_page0_x72.00_y298.20)
-  - [Difference between .com and On-Premise](#_page0_x72.00_y350.64)
 - [Specification](#_page0_x72.00_y404.35)
   - [Term](#_page0_x72.00_y514.98)
   - [Show the result of round in playing game](#_page0_x72.00_y652.33)
@@ -12,12 +10,6 @@
 - [Internal specification](#_page2_x72.00_y204.44)
 - [Extent of the impact](#_page2_x72.00_y265.43)
 - [Restriction](#_page2_x72.00_y332.42)
-
-# <a name="_page0_x72.00_y298.20"></a>General information
-
-## <a name="_page0_x72.00_y350.64"></a>**Difference between .com and On-Premise**
-
-None
 
 # <a name="_page0_x72.00_y404.35"></a>Specification
 
