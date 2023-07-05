@@ -1,7 +1,4 @@
 # [Painter chooses word] [Playing game] Show word for painter chosen in playing game
-
-- [General information](#_page0_x72.00_y312.74)
-  - [Difference between .com and On-premise](#_page0_x72.00_y365.19)
 - [Specification](#_page0_x72.00_y418.89)
   - [Term](#_page0_x72.00_y544.07)
   - [Show words for painter chosen](#_page0_x72.00_y706.72)
@@ -12,12 +9,6 @@
 - [Internal specification](#_page2_x72.00_y645.12)
 - [Extent of the impact](#_page3_x72.00_y72.00)
 - [Restriction](#_page3_x72.00_y118.99)
-
-# <a name="_page0_x72.00_y312.74"></a>General information
-
-## <a name="_page0_x72.00_y365.19"></a>**Difference between .com and On-Premise**
-
-None
 
 # <a name="_page0_x72.00_y418.89"></a>Specification
 
